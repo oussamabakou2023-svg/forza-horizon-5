@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 import { viteSingleFile } from 'vite-plugin-singlefile'
 
 export default defineConfig({
-  base: '/forza-horizon-5/', // <--- تم التعديل هنا
+  base: '/forza-horizon-5/', // <--- ضع اسم المستودع هنا بين الشرطتين
   plugins: [react(), tailwindcss(), viteSingleFile()],
 })
